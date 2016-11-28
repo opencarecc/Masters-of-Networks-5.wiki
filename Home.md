@@ -7,6 +7,7 @@ We worked in groups, each group exploring an approach to apply network and data 
 Data are documented here: https://github.com/opencarecc/opencare-data-documentation/blob/master/apiary.apib
 
 The groups were as follows:
+
 1. Networks of tag enrichment (Amelia Hassoun, Guy Melançon).
 1. Filtering the co-occurrences graph for co-occurrences happening across different threads (Noemi Salantiu, Jason Vallet).
 1. Filtering the co-occurrences graph for `n > 1` authors (Franca Locati, Medhin Paolos, Alberto Cottica)
