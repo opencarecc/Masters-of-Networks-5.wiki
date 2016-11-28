@@ -19,5 +19,19 @@ We also agreed that this way of exploring is conducive to "drilling down" to rea
 
 We reduced the co-occurrences graph filtering for number of different users making the same co-occurrence at least `n` times. 
 
-* When `n = 2`,
+* When `n = 1` (not reduced) there are 587 tags connected by 7,489 co-occurrences.
+* When `n >= 2` there are 261 tags connected by 944 co-occurrences
+* When `n >= 3` there are 116 tags connected by 215 co-occurrences.
+* When `n >= 4` there are 53 tags connected by 80 co-occurrences.
+
+The graph reduced for `n >= 4` yields the clearest results for our data:
+
+![The co-occurrences graph filtered by n>3](https://github.com/opencarecc/Masters-of-Networks-5/blob/master/Filtered%20co-occurrence%20graph/Images/Filtered_co-occurrences_%3E_3.png)
+
+There is clear structure in this graph. There are smaller connected components with two or three tags each; and a giant component. The latter is itself highly structured. There is a "mainland" to the west, where the most frequent co-occurrences are `migration-building relationships`, `migration-resource strain`, `resource strain-crisis` and `community based care-distributing care burden`. A "peninsula" to the west, formed of tags clustered around mental health, connects to the mainland only through one single tag, `skill sharing`. We can hazard several tentative conclusions, such us: 
+
+1. Migration is seen by the opencare commmunity as the biggest care issue on the table. 
+1. Migration is closely tied to several other care issues. It is almost as migration were a compounding factor.
+1. Mental health and stress are clearly a major concern for this community. 
+1. Skill sharing (the only "bridge" between the mainland and the Western "Island") is very central in this graph. 
 
