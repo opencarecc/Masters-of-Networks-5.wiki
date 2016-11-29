@@ -10,6 +10,7 @@ The groups were as follows:
 
 1. Networks of tag enrichment (Amelia Hassoun, Guy Melançon).
 1. Filtering the co-occurrences graph for co-occurrences happening across different threads (Noemi Salantiu, Jason Vallet).
-1. Filtering the co-occurrences graph for `n > 1` authors (Franca Locati, Medhin Paolos, Alberto Cottica)
-1. Exploring the paths between high-strength edges in the co-occurrences graph (Federico Monaco, Bruno Pinaud)
+1. Filtering the co-occurrences graph for `n > 1` authors (Franca Locati, Medhin Paolos, Alberto Cottica).
+1. Exploring the paths between high-strength edges in the co-occurrences graph (Federico Monaco, Bruno Pinaud).
+1. A machine learning approach to association patterns in groups (Benjamin Renoust).
 
