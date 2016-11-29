@@ -35,5 +35,5 @@ There is clear structure in this graph. There are smaller connected components w
 1. Migration is seen by the opencare commmunity as the biggest care issue on the table. 
 1. Migration is closely tied to several other care issues. It is almost as migration were a compounding factor.
 1. Mental health and stress are clearly a major concern for this community. 
-1. Skill sharing (the only "bridge" between the mainland and the western "Island") is very central in this graph. 
+1. `Skill sharing` (the only "bridge" between the mainland and the western "Island") is very central in this graph. 
 
