@@ -28,7 +28,7 @@ The graph reduced for `n >= 4` yields the clearest results for our data:
 
 ![The co-occurrences graph filtered by n>3](https://github.com/opencarecc/Masters-of-Networks-5/blob/master/Filtered%20co-occurrence%20graph/Images/Filtered_co-occurrences_%3E_3.png)
 
-Edges are colour-coded for number of different authors making the same association between the two tags (redder nodes encode more authors, . Nodes are size-coded for degree (number of connections) in the unreduced graph. 
+Edges are colour-coded for number of different authors making the same association between the two tags (redder edges encode more authors. The maximum number of different authors behind an edge is 8; in the filtered graph, the minimum value is of course 4). Nodes are size-coded for degree (number of connections) in the unreduced graph. 
 
 There is clear structure in this graph. There are smaller connected components with two or three tags each; and a giant component. The latter is itself highly structured. There is a "mainland" to the west, where the most frequent co-occurrences are `migration-building relationships`, `migration-resource strain`, `resource strain-crisis` and `community based care-distributing care burden`. A "peninsula" to the west, formed of tags clustered around mental health, connects to the mainland only through one single tag, `skill sharing`. We can hazard several tentative conclusions, such us: 
 
